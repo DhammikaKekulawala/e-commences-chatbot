@@ -1,0 +1,12 @@
+.env
+
+db.sqlite
+__pycache__/
+
+venv
+venv/
+
+
+__pycache__/
+
+faq_data.csv
